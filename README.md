@@ -14,3 +14,16 @@ A complete Hospital Information System built with Django and Python — running 
 Python • Django • SQLite/PostgreSQL • HTML/CSS • JavaScript
 
 Built and maintained by Mohammed Asaduzzaman. The system is used daily by hospital staff for patient care, billing and reporting.
+
+## Screenshots
+
+### Login — Popular General Hospital, Kurigram
+![HIS login](his-login-popular.png)
+
+### Dashboard — Popular General Hospital, Kurigram
+![HIS dashboard — Popular](his-dashboard-popular.png)
+
+### Dashboard — Green Hospital & Diagnostic Center
+![HIS dashboard — Green](his-dashboard-green.png)
+
+
